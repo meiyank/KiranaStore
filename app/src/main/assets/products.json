@@ -1,0 +1,220 @@
+{
+  "categories": [
+    {
+      "categoryId": "C01",
+      "categoryName": "Rice",
+      "products": [
+        {
+          "productId": "R001",
+          "name": "Basmati Rice",
+          "description": "Premium quality basmati rice",
+          "image": "basmati.png",
+          "variants": [
+            { "variantId": "R001-V1", "type": "Basmati", "weight": "1 kg", "price": 120, "stock": 50 },
+            { "variantId": "R001-V2", "type": "Basmati", "weight": "5 kg", "price": 580, "stock": 20 }
+          ]
+        },
+        {
+          "productId": "R002",
+          "name": "Sona Masoori Rice",
+          "description": "Lightweight daily-use rice",
+          "image": "sona_masoori.png",
+          "variants": [
+            { "variantId": "R002-V1", "type": "Sona Masoori", "weight": "1 kg", "price": 70, "stock": 100 },
+            { "variantId": "R002-V2", "type": "Sona Masoori", "weight": "10 kg", "price": 650, "stock": 30 }
+          ]
+        }
+      ]
+    },
+
+    {
+      "categoryId": "C02",
+      "categoryName": "Spices",
+      "products": [
+        {
+          "productId": "S001",
+          "name": "Haldi Powder",
+          "description": "Pure turmeric powder",
+          "image": "haldi.png",
+          "variants": [
+            { "variantId": "S001-V1", "type": "Powder", "weight": "100 g", "price": 30, "stock": 200 },
+            { "variantId": "S001-V2", "type": "Powder", "weight": "500 g", "price": 140, "stock": 80 }
+          ]
+        },
+        {
+          "productId": "S002",
+          "name": "Dhania Powder",
+          "description": "Fresh coriander powder",
+          "image": "dhania.png",
+          "variants": [
+            { "variantId": "S002-V1", "type": "Powder", "weight": "100 g", "price": 25, "stock": 150 }
+          ]
+        },
+        {
+          "productId": "S003",
+          "name": "Red Chilli Powder",
+          "description": "Spicy red chilli powder",
+          "image": "chilli.png",
+          "variants": [
+            { "variantId": "S003-V1", "type": "Powder", "weight": "100 g", "price": 35, "stock": 120 }
+          ]
+        }
+      ]
+    },
+
+    {
+      "categoryId": "C03",
+      "categoryName": "Oil",
+      "products": [
+        {
+          "productId": "O001",
+          "name": "Sarso Oil",
+          "description": "Pure mustard oil",
+          "image": "sarso_oil.png",
+          "variants": [
+            { "variantId": "O001-V1", "type": "Mustard Oil", "weight": "1 litre", "price": 160, "stock": 40 },
+            { "variantId": "O001-V2", "type": "Mustard Oil", "weight": "5 litre", "price": 780, "stock": 10 }
+          ]
+        },
+        {
+          "productId": "O002",
+          "name": "Refined Oil",
+          "description": "Refined sunflower oil",
+          "image": "refined_oil.png",
+          "variants": [
+            { "variantId": "O002-V1", "type": "Sunflower", "weight": "1 litre", "price": 150, "stock": 35 }
+          ]
+        }
+      ]
+    },
+
+    {
+      "categoryId": "C04",
+      "categoryName": "Pulses",
+      "products": [
+        {
+          "productId": "P001",
+          "name": "Toor Dal",
+          "description": "High protein toor dal",
+          "image": "toor_dal.png",
+          "variants": [
+            { "variantId": "P001-V1", "type": "Dal", "weight": "1 kg", "price": 160, "stock": 60 }
+          ]
+        },
+        {
+          "productId": "P002",
+          "name": "Moong Dal",
+          "description": "Healthy green gram dal",
+          "image": "moong_dal.png",
+          "variants": [
+            { "variantId": "P002-V1", "type": "Dal", "weight": "1 kg", "price": 140, "stock": 70 }
+          ]
+        }
+      ]
+    },
+
+    {
+      "categoryId": "C05",
+      "categoryName": "Essentials",
+      "products": [
+        {
+          "productId": "E001",
+          "name": "Sugar",
+          "description": "Refined white sugar",
+          "image": "sugar.png",
+          "variants": [
+            { "variantId": "E001-V1", "type": "Crystal", "weight": "1 kg", "price": 45, "stock": 100 }
+          ]
+        },
+        {
+          "productId": "E002",
+          "name": "Salt",
+          "description": "Iodized salt",
+          "image": "salt.png",
+          "variants": [
+            { "variantId": "E002-V1", "type": "Iodized", "weight": "1 kg", "price": 20, "stock": 200 }
+          ]
+        }
+      ]
+    },
+
+    {
+      "categoryId": "C06",
+      "categoryName": "Flours",
+      "products": [
+        {
+          "productId": "F001",
+          "name": "Besan",
+          "description": "Pure gram flour",
+          "image": "besan.png",
+          "variants": [
+            { "variantId": "F001-V1", "type": "Gram Flour", "weight": "500 g", "price": 60, "stock": 80 },
+            { "variantId": "F001-V2", "type": "Gram Flour", "weight": "1 kg", "price": 110, "stock": 50 }
+          ]
+        },
+        {
+          "productId": "F002",
+          "name": "Maida",
+          "description": "Refined wheat flour",
+          "image": "maida.png",
+          "variants": [
+            { "variantId": "F002-V1", "type": "Refined Flour", "weight": "1 kg", "price": 50, "stock": 70 }
+          ]
+        },
+        {
+          "productId": "F003",
+          "name": "Sattu",
+          "description": "Roasted gram flour",
+          "image": "sattu.png",
+          "variants": [
+            { "variantId": "F003-V1", "type": "Roasted Gram", "weight": "500 g", "price": 55, "stock": 60 },
+            { "variantId": "F003-V2", "type": "Roasted Gram", "weight": "1 kg", "price": 100, "stock": 40 }
+          ]
+        }
+      ]
+    },
+
+    {
+      "categoryId": "C07",
+      "categoryName": "Snacks",
+      "products": [
+        {
+          "productId": "N001",
+          "name": "Biscuit",
+          "description": "Crunchy tea-time biscuits",
+          "image": "biscuit.png",
+          "variants": [
+            { "variantId": "N001-V1", "type": "Glucose", "weight": "200 g", "price": 30, "stock": 100 },
+            { "variantId": "N001-V2", "type": "Marie", "weight": "250 g", "price": 35, "stock": 90 }
+          ]
+        },
+        {
+          "productId": "N002",
+          "name": "Papad",
+          "description": "Crispy urad papad",
+          "image": "papad.png",
+          "variants": [
+            { "variantId": "N002-V1", "type": "Urad", "weight": "200 g", "price": 45, "stock": 60 }
+          ]
+        }
+      ]
+    },
+
+    {
+      "categoryId": "C08",
+      "categoryName": "Beverages",
+      "products": [
+        {
+          "productId": "B001",
+          "name": "Chaipatti",
+          "description": "Strong tea leaves",
+          "image": "chaipatti.png",
+          "variants": [
+            { "variantId": "B001-V1", "type": "Tea Leaves", "weight": "250 g", "price": 120, "stock": 50 },
+            { "variantId": "B001-V2", "type": "Tea Leaves", "weight": "500 g", "price": 230, "stock": 30 }
+          ]
+        }
+      ]
+    }
+  ]
+}
